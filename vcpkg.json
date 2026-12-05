@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "thane-deck-bridge",
+  "version-semver": "0.2.0",
+  "description": "Thane Deck Bridge: the SKSE plugin that writes the player's state for the Thane Deck Stream Deck plugin.",
+  "supports": "windows & x64",
+  "dependencies": [
+    "directxmath",
+    "directxtk",
+    "fmt",
+    "rapidcsv",
+    "spdlog",
+    "xbyak"
+  ]
+}
